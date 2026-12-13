@@ -15,6 +15,28 @@ window.SITE = {
 
 window.PROJECTS = [
      {
+    title: "BakassiSea: How the Tide Moves Water in the Cross River Estuary",
+    topic: "BakassiSea project",
+    description: "Modelled tidal currents at spring tide, flood and ebb, in the dry and wet season, from a first-order 2D model (ANUGA). Colour is current speed. Not validated; probably underestimates speeds; tide and river only; not for safety decisions.",
+    area: "Cross River estuary and Bakassi coast, Cameroon",
+    tools: ["Python", "ANUGA", "GEBCO", "Open-Meteo"],
+    year: 2026,
+    image: "maps/bakassisea-flood-ebb-bakassi.png",
+    pdf: "maps/bakassisea-flood-ebb-bakassi.pdf",
+    link: ""
+  },
+  {
+    title: "BakassiSea: One Day of Tidal Currents (animation)",
+    topic: "BakassiSea project",
+    description: "Animation of 24 hours of tidal currents from the first-order model: water flows out of the estuary mouth on the ebb and back in on the flood. Colour is current speed, not danger.",
+    area: "Cross River estuary and Bakassi coast, Cameroon",
+    tools: ["Python", "ANUGA"],
+    year: 2026,
+    image: "maps/bakassisea-tide-animation.gif",
+    pdf: "",
+    link: ""
+  },
+     {
     title: "BakassiSea: Climate of the Bakassi Coast",
     topic: "BakassiSea project",
     description: "Month-by-month rain, Cross River flow, waves and the share of CAUTION or AVOID days at three study points, from 30 to 35 years of ERA5, GloFAS and Copernicus wave reanalysis data. Seasonal patterns under draft thresholds, not a forecast; yearly rainfall totals are uncertain.",
