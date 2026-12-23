@@ -14,6 +14,17 @@ window.SITE = {
 };
 
 window.PROJECTS = [
+   window.projects = [
+  {
+    title: "BakassiSea Dashboard: Daily Sea-State Guide for the Bakassi Coast",
+    ...                                    <- my new card
+    link: "YOUR-LINK"
+  },
+  {
+    ...first old card...
+  },
+  ...
+];
      {
     title: "BakassiSea: How the Tide Moves Water in the Cross River Estuary",
     topic: "BakassiSea project",
