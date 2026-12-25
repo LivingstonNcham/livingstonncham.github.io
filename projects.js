@@ -23,7 +23,7 @@ window.PROJECTS = [
     year: 2026,
     image: "maps/bakassisea-dashboard.png",
     pdf: "",
-    link: "YOUR-LINK"
+    link: "bakassisea.streamlit.app"
   },
      {
     title: "BakassiSea: How the Tide Moves Water in the Cross River Estuary",
