@@ -15,6 +15,17 @@ window.SITE = {
 
 window.PROJECTS = [
      {
+    title: "BakassiSea Dashboard: Daily Sea-State Guide for the Bakassi Coast",
+    topic: "BakassiSea project",
+    description: "A free daily guide with green, yellow and red labels for three points off the Bakassi coast, a tide and currents page from a first-order model, and a climate page. Draft thresholds, not an official safety standard. English and French.",
+    area: "Bakassi coast, Cameroon",
+    tools: ["Python", "Streamlit", "Open-Meteo", "ANUGA"],
+    year: 2026,
+    image: "maps/bakassisea-dashboard.png",
+    pdf: "",
+    link: "YOUR-LINK"
+  },
+     {
     title: "BakassiSea: How the Tide Moves Water in the Cross River Estuary",
     topic: "BakassiSea project",
     description: "Modelled tidal currents at spring tide, flood and ebb, in the dry and wet season, from a first-order 2D model (ANUGA). Colour is current speed. Not validated; probably underestimates speeds; tide and river only; not for safety decisions.",
